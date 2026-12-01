@@ -1,6 +1,7 @@
 
 import { useState } from "react";
 import { clearPlanningSession, paths } from "../services/navigation";
+import voyagerLogo from "../assets/voyager-logo.png";
 
 function Navbar() {
   const [user] = useState(() => {
@@ -21,8 +22,16 @@ function Navbar() {
 
   return (
     <nav className="navbar">
-      <a href={user ? paths.globe : "/#home"} className="navbar-logo">
-        LOGO
+      <a
+        href={user ? paths.globe : "/#home"}
+        className="navbar-logo"
+        aria-label="Voyager Home"
+      >
+        <img
+          src={voyagerLogo}
+          alt="Voyager"
+          className="navbar-logo-image"
+        />
       </a>
 
       <div className="navbar-links">

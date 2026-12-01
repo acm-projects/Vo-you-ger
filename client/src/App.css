@@ -65,11 +65,20 @@ main {
 }
 
 .navbar-logo {
+  display: inline-flex;
+  align-items: center;
   font-family: "Playfair Display", Georgia, serif;
   font-size: 22px;
   font-weight: 600;
   letter-spacing: 0.5px;
   color: #111;
+}
+
+.navbar-logo-image {
+  display: block;
+  height: 48px;
+  width: auto;
+  object-fit: contain;
 }
 
 .navbar-links {
@@ -2367,6 +2376,10 @@ main {
 
   .navbar-logo {
     font-size: 23px;
+  }
+
+  .navbar-logo-image {
+    height: 40px;
   }
 
   .hero-section {
