@@ -19,6 +19,10 @@
   color: #34291f;
 }
 
+.trip-home .navbar-logo-image {
+  height: 44px;
+}
+
 .trip-home .navbar-links a:hover {
   color: #6b4d3c;
 }
